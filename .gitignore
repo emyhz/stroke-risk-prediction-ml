@@ -1,0 +1,9 @@
+# ignore datasets
+data/
+*.xpt
+
+# common python/jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
